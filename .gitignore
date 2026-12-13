@@ -2,3 +2,6 @@ node_modules/
 dist/
 *.tsbuildinfo
 .wrangler/
+out/
+.playwright-cli/
+test-results/
